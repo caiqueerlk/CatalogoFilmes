@@ -1,0 +1,22 @@
+@host = http://localhost:5080
+
+### Listar
+GET {{host}}/api/filmes
+
+### Cadastrar
+POST {{host}}/api/filmes
+Content-Type: application/json
+
+{ "titulo": "Matrix", "diretor": "Lana Wachowski", "anoLancamento": 1999, "disponivel": true }
+
+### Consultar
+GET {{host}}/api/filmes/1
+
+### Atualizar
+PUT {{host}}/api/filmes/1
+Content-Type: application/json
+
+{ "titulo": "Matrix", "diretor": "Lana Wachowski", "anoLancamento": 1999, "disponivel": false }
+
+### Excluir
+DELETE {{host}}/api/filmes/1
